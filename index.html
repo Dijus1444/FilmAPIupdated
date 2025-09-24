@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Movies App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+ 
+  <h1>All Movies</h1>
+  <ol id="all-movies-list">
+    <!-- movies API -->
+  </ol>
+ 
+  <hr>
+ 
+  <h2>Favorites</h2>
+  <input type="text" id="movie-input" placeholder="Movie title to add">
+  <button id="add-button">Add</button>
+  <p id="message" style="color: red;"></p>
+  <ul id="favorites-list">
+    <!-- favorite movies -->
+  </ul>
+ 
+  <!-- Modal -->
+  <div id="modal" class="modal-hidden">
+    <div class="modal-content">
+      <span id="modal-close" class="modal-close">&times;</span>
+      <h2 id="modal-title"></h2>
+      <p><strong>Director:</strong> <span id="modal-director"></span></p>
+      <p><strong>Year:</strong> <span id="modal-year"></span></p>
+      <p><strong>Rating:</strong> <span id="modal-rating"></span></p>
+      <p><strong>Description:</strong> <span id="modal-description"></span></p>
+    </div>
+  </div>
+ 
+  <script src="script.js"></script>
+</body>
+</html>
